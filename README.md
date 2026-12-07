@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Liberty 👋
 
-<!--
-**liberty0802/liberty0802** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Management & Information Systems Student
 
-Here are some ideas to get you started:
+💻 Interested in AI Application Development and Full-Stack Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python, SQL, React, TypeScript and FastAPI.
+
+## 🚀 Featured Projects
+
+### 1. StudyAgent
+An AI-powered document assistant based on RAG.
+
+- PDF, Markdown and TXT document processing
+- Vector retrieval with ChromaDB
+- Streaming responses with SSE
+- Function Calling and Todo management
+- Tech Stack: React, TypeScript, FastAPI, ChromaDB, SQLite
+
+[View Repository](https://github.com/liberty0802/StudyAgent)
+
+### 2. LinguaMate
+An AI-powered English learning assistant.
+
+- Chinese-to-English expression generation
+- Vocabulary and phrase explanations
+- English sentence pattern analysis
+- Text-to-speech and learning history
+- Tech Stack: React, TypeScript, FastAPI, DeepSeek API
+
+[View Repository](https://github.com/liberty0802/LinguaMate)
+
+## 🛠️ Technologies
+
+- Languages: Python, C++, SQL, TypeScript
+- Frontend: React, HTML, CSS
+- Backend: FastAPI
+- AI: LLM API, RAG, ChromaDB
+- Tools: Git, GitHub, VS Code
+
+## 🎯 Currently
+
+Building AI applications and improving my full-stack development skills.
